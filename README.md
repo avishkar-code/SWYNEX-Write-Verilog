@@ -66,7 +66,7 @@ The following tools are used:
 | Tool | Purpose |
 |---|---|
 | EDA Playground | Online simulation environment |
-| Icarus Verilog | Verilog simulator |
+| Aldec Riviera | Verilog simulator |
 | Verilog HDL | Hardware description language |
 
 The testbench applies input combinations to the digital controller and observes its output.
